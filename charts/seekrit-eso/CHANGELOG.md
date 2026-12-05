@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.10](https://github.com/mileszim/seekrit/compare/chart-v0.7.9...chart-v0.7.10) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* release main ([#712](https://github.com/mileszim/seekrit/issues/712)) ([7ed571d](https://github.com/mileszim/seekrit/commit/7ed571db3f81cf4b64f2620bff930a7ac6aaebdb))
+
 ## [0.7.9](https://github.com/mileszim/seekrit/compare/chart-v0.7.8...chart-v0.7.9) (2026-12-04)
 
 
