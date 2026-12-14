@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.13](https://github.com/mileszim/seekrit/compare/chart-wasmcloud-v0.4.12...chart-wasmcloud-v0.4.13) (2026-12-14)
+
+
+### Miscellaneous Chores
+
+* release main ([#808](https://github.com/mileszim/seekrit/issues/808)) ([816741b](https://github.com/mileszim/seekrit/commit/816741bdde7ddc8d21ad60523ecde5cf50c35f9d))
+
 ## [0.4.12](https://github.com/mileszim/seekrit/compare/chart-wasmcloud-v0.4.11...chart-wasmcloud-v0.4.12) (2026-12-08)
 
 
