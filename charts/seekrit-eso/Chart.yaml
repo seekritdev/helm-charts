@@ -8,7 +8,7 @@ description: >-
   unmodified ESO.
 type: application
 version: 0.7.11
-appVersion: 0.10.1
+appVersion: 0.10.2
 keywords:
   - seekrit
   - secrets
