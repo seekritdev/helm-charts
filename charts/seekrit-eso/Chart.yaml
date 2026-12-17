@@ -7,7 +7,7 @@ description: >-
   SecretStore so you only write ExternalSecret resources. Runs on stock,
   unmodified ESO.
 type: application
-version: 0.7.12
+version: 0.7.13
 appVersion: 0.10.3
 keywords:
   - seekrit
